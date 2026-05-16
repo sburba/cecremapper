@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CEC Remapper</string>
+    <string name="accessibility_service_description">This service detects HDMI-CEC back button presses and allows remapping them to other actions.</string>
+</resources>
